@@ -4,6 +4,8 @@
 
 <h1 align="center">SAG2</h1>
 
+**Foundry reproduction (MuSiQue, 1,000 questions):** [中文精读与实验结果](./sag2/docs/SAG2-v2-中文精读.md) · [Run script](./sag2/scripts/run_foundry.py) · [Metrics](./sag2/results/foundry/summary.json)
+
 <p align="center">
   <strong>English</strong> · <a href="README-CN.md">简体中文</a>
 </p>
